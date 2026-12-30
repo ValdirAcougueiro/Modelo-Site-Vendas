@@ -273,7 +273,6 @@ list-style: none;
   color: #fff;
 }
 
-.boxs a {
 .boxs p {
   color: #fff;
   text-align: justify;
@@ -285,9 +284,6 @@ list-style: none;
     flex-direction: column;
   }
   footer .boxs {
-    width: 320px;
-    min-height: 150px;
-    padding: 20px;
     width: 100%;
     text-align: center;
   }
