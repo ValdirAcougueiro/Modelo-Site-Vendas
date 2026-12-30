@@ -4,6 +4,10 @@
   box-sizing: border-box;
 }
 
+/*navbar
+Cadastro
+Rodape*/
+
 /* Navbar*/
 .body_inicio a {
   color: #fff;
@@ -233,4 +237,57 @@ nav {
 
 .registrar a:hover {
   text-decoration: underline;
+}
+
+/*Rodape */
+
+footer {
+  width: 100%;
+  min-height: 250px;
+  background-color: #444;
+  display: flex;
+}
+
+footer .boxs{
+  width: 320px;
+  min-height: 150px;
+  padding: 20px;
+}
+
+footer .boxs:nth-child(4) {
+  width: 400px;
+}
+.boxs h2 {
+  color: #fff;
+  margin-bottom: 20px;
+}
+.boxs ul li {
+margin: 10px 0px;
+list-style: none;
+}
+.boxs ul li a {
+  color: #ddd;
+  text-decoration: none;
+}
+.boxs ul li a:hover{
+  color: #fff;
+}
+
+.boxs a {
+  color: #fff;
+  text-align: justify;
+}
+
+
+@media (max-weight: 950px) {
+  footer {
+    flex-direction: column;
+  }
+  footer .boxs {
+    width: 320px;
+    min-height: 150px;
+    padding: 20px;
+    text-align: center;
+  }
+
 }
