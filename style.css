@@ -4,10 +4,28 @@
   box-sizing: border-box;
 }
 
+<<<<<<< Updated upstream
+=======
+main {
+  height: 92vh;
+  /*define a altura de um elemento para ocupar 92%
+  da altura total da janela de visualização (viewport)
+  do navegador.
+  vh1 = viewport 1%*/
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #58B3E8;
+  /*background-size: cover;
+  background-position: center;*/
+}
+
 /*navbar
 Cadastro
 Rodape*/
 
+>>>>>>> Stashed changes
 /* Navbar*/
 .body_inicio a {
   color: #fff;
@@ -21,6 +39,7 @@ Rodape*/
 
 .nav-teste {
     background: url('img/1379802.jpg') no-repeat center center;
+    /*Usa a imagem de fundo para cobrir a tela, preenchendo */
     background-size: cover;
     height: 92vh;
 }
@@ -117,6 +136,7 @@ nav {
   align-items: center;
   font-family: system-ui, -apple-system, Helvetica, Arial, sans-serif;
   background: #23232e;
+  background: #10557E;
   height: 8vh;
 }
 
@@ -136,6 +156,8 @@ nav {
 .container {
    width: 420px;
    background-color: transparent;
+   /*background-color: transparent;*/
+   background-color: #A4CDE5;
    border: 2px solid rgba(255, 0, 0, 0.5);
    border-radius: 10px;
    color: #fff;
@@ -238,6 +260,7 @@ nav {
 .registrar a:hover {
   text-decoration: underline;
 }
+=======
 
 /*Rodape */
 
@@ -245,6 +268,7 @@ footer {
   width: 100%;
   min-height: 250px;
   background-color: #444;
+  background-color: #073863;
   display: flex;
 }
 
@@ -303,6 +327,7 @@ list-style: none;
   justify-content: space-between;
   align-items: center;
   background: #333;
+  background: #042542;
   padding: 0px 20px;
 }
 .footer .sociais {
@@ -332,3 +357,4 @@ transition: color .3s linear;
 .sociais .social:hover a {
   color: #fff;
 }
+>>>>>>> Stashed changes
