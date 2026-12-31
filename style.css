@@ -4,8 +4,6 @@
   box-sizing: border-box;
 }
 
-<<<<<<< Updated upstream
-=======
 main {
   height: 92vh;
   /*define a altura de um elemento para ocupar 92%
@@ -25,7 +23,6 @@ main {
 Cadastro
 Rodape*/
 
->>>>>>> Stashed changes
 /* Navbar*/
 .body_inicio a {
   color: #fff;
@@ -258,8 +255,6 @@ nav {
 .registrar a:hover {
   text-decoration: underline;
 }
-<<<<<<< Updated upstream
-=======
 
 /*Rodape */
 
