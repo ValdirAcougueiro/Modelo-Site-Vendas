@@ -135,7 +135,6 @@ nav {
   justify-content: space-around;
   align-items: center;
   font-family: system-ui, -apple-system, Helvetica, Arial, sans-serif;
-  background: #23232e;
   background: #10557E;
   height: 8vh;
 }
@@ -155,7 +154,6 @@ nav {
 
 .container {
    width: 420px;
-   background-color: transparent;
    /*background-color: transparent;*/
    background-color: #A4CDE5;
    border: 2px solid rgba(255, 0, 0, 0.5);
@@ -260,6 +258,7 @@ nav {
 .registrar a:hover {
   text-decoration: underline;
 }
+<<<<<<< Updated upstream
 =======
 
 /*Rodape */
@@ -267,7 +266,6 @@ nav {
 footer {
   width: 100%;
   min-height: 250px;
-  background-color: #444;
   background-color: #073863;
   display: flex;
 }
@@ -326,7 +324,6 @@ list-style: none;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: #333;
   background: #042542;
   padding: 0px 20px;
 }
